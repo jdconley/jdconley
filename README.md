@@ -20,7 +20,7 @@ Based in **South Lake Tahoe, CA**. I’ve been shipping software for **25+ years
 
 - **Meanwhile**: I started it in 2026 and lead it. Websites, apps, and back office tools for small businesses, kept current.
 - **AfterHour** Head of Engineering, 2022 to 2026. Consumer finance social, AI trading, AI product development workflows.
-- **Brava**: VP / Head of Engineering (software). Complex consumer IoT + custom Linux OS; acquired in 2019 by [Middleby](https://www.google.com/finance/quote/MIDD:NASDAQ) (`$MIDD`).
+- **Brava**: VP and Head of Software Engineering. Complex consumer IoT + custom Linux OS; acquired in 2019 by [Middleby](https://www.google.com/finance/quote/MIDD:NASDAQ) (`$MIDD`).
 - **RealCrowd**: Co-founder / CTO. Direct commercial real estate investing marketplace (YC Summer 2013).
 - **Disney / Playdom**: Principal engineer; shipped profitable games and platform tech.
 
