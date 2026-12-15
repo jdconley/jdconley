@@ -198,7 +198,7 @@ function extractKeyInfo(document) {
     if (title) info.projects.push({ title, desc });
   }
 
-  const currentRole = document.querySelector("#current-role .last-project-copy");
+  const currentRole = document.querySelector("#recent-work .last-project-copy");
   if (currentRole) {
     const text = currentRole.textContent.trim().split(/\.\s/)[0];
     info.currentRole = text.length > 200 ? text.slice(0, 200) + "..." : text + ".";
@@ -258,7 +258,7 @@ ${p.markdown}
 </page>`
   );
 
-  return `# JD Conley — Full Site Content
+  return `# JD Conley: Full Site Content
 
 > This file contains the full markdown content of all public pages on jdconley.com.
 > It is intended for LLMs and AI agents that can consume a single large context.

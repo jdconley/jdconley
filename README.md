@@ -7,7 +7,7 @@ Product-oriented engineering leader. I build software people want.
 - **[X / Twitter](https://twitter.com/wackie)**
 - **[Hacker News](https://news.ycombinator.com/user?id=jconley)**
 
-Based in **South Lake Tahoe, CA**. I’ve been shipping software for **25+ years**. I’m a **Y Combinator alum**, startup advisor, builder, and (rarely) investor.
+Based in **South Lake Tahoe, CA**. I’ve been shipping software for **25+ years**. I’m a **Y Combinator alum**, and I lead **Meanwhile**.
 
 ## What I do
 
@@ -18,8 +18,8 @@ Based in **South Lake Tahoe, CA**. I’ve been shipping software for **25+ years
 
 ## Highlights
 
-- **Meanwhile** Co-Founder. Websites, apps, and back office tools for SMB operators.
-- **AfterHour** Head of Engineering, 2022–2026. Consumer finance social, AI trading, AI product development workflows.
+- **Meanwhile**: I started it in 2026 and lead it. Websites, apps, and back office tools for small businesses, kept current.
+- **AfterHour** Head of Engineering, 2022 to 2026. Consumer finance social, AI trading, AI product development workflows.
 - **Brava**: VP / Head of Engineering (software). Complex consumer IoT + custom Linux OS; acquired in 2019 by [Middleby](https://www.google.com/finance/quote/MIDD:NASDAQ) (`$MIDD`).
 - **RealCrowd**: Co-founder / CTO. Direct commercial real estate investing marketplace (YC Summer 2013).
 - **Disney / Playdom**: Principal engineer; shipped profitable games and platform tech.
@@ -41,14 +41,12 @@ We're making custom software affordable for owner-operators today. The bigger be
 
 I also make **[Pounce](https://play.conleychaos.com)** through my own company, [Conley Chaos](https://conleychaos.com). It's an iPhone and iPad app for families and couples who play together. Family game night, every night. It's [on the App Store](https://apps.apple.com/app/id6829560061) with Cat Tower, a rummy-style card game, Tuna Tiles, and the Daily Dish: four new puzzles every day, the same for the whole family. Put the table on the TV (the Apple TV app, or any browser on the big screen) and each phone holds just its own cards. Version 1.4 landed December 2 with three more games. Birdwatch is a trick-taking card game in teams. Toy Tumble has everyone playing at once. Purrtrait is draw-and-guess for the whole room. It's on Apple TV too, and every game plays in a web browser. Pounce Pass arrived in 1.5. New players get 14 days to host, guests join free, and early players keep lifetime access. The code is [on GitHub](https://github.com/jdconley/pounce).
 
-Previously Head of Engineering at AfterHour. Still doing a little advising and investing (incl. **Pioneer Fund** / **Orange Fund**).
-
 ## Recent projects
 
-- **[A Better Time](https://www.jdconley.com/a-better-time)** — A gentler clock that follows the sun. Explore your location’s optimal time.
-- **[wodbrains](https://github.com/jdconley/wodbrains)** — Builds a smart timer from any workout: paste text, drop a screenshot, share a URL, or describe what you want.
-- **[deadhand](https://github.com/jdconley/deadhand)** — Remote command and control for Cursor AI local agents.
-- **[jdconley](https://github.com/jdconley/jdconley)** — This repo: jdconley.com plus build-in-public logs and tooling.
+- **[A Better Time](https://www.jdconley.com/a-better-time)**: A gentler clock that follows the sun. Explore your location’s optimal time.
+- **[wodbrains](https://github.com/jdconley/wodbrains)**: Builds a smart timer from any workout: paste text, drop a screenshot, share a URL, or describe what you want.
+- **[deadhand](https://github.com/jdconley/deadhand)**: Remote command and control for Cursor AI local agents.
+- **[jdconley](https://github.com/jdconley/jdconley)**: This repo: jdconley.com plus build-in-public logs and tooling.
 
 ## How this repo is “built in public”
 
