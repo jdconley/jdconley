@@ -7,7 +7,7 @@ import satori from "satori";
 import sharp from "sharp";
 
 const fonts = new Map();
-export const archiveSocial = { slug: "index", title: "Starin’ at the Wall", ogImage: "/blog-assets/og/index-v1.jpg", ogImageAlt: "STEP BACK. A wall opens onto Lake Tahoe beyond a writing desk — JD Conley." };
+export const archiveSocial = { slug: "index", title: "Starin’ at the Wall", ogImage: "/blog-assets/og/index-v1.jpg", ogImageAlt: "STEP BACK. A wall opens onto Lake Tahoe beyond a writing desk. JD Conley." };
 
 export async function prepareShareImage(post, root) {
   const artwork = await renderShareImage({ ...post, root });

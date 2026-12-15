@@ -344,6 +344,27 @@ figcaption {
   display: flex;
 }
 
+.section.recent-work {
+  padding-top: 0;
+  padding-left: 28%;
+  display: block;
+}
+
+.recent-work-item {
+  flex-direction: row;
+  align-items: flex-start;
+  display: flex;
+}
+
+.recent-work-role {
+  color: var(--medium-slate-blue);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  margin-top: 1.2em;
+  font-size: .6em;
+  font-weight: 600;
+}
+
 .section.quotes {
   flex-direction: column;
   align-items: flex-start;
@@ -1782,7 +1803,7 @@ figcaption {
     padding-top: 12vh;
   }
 
-  .section.last-project {
+  .section.last-project, .section.recent-work {
     padding-left: 10%;
   }
 
@@ -2063,6 +2084,14 @@ figcaption {
   .section.last-project {
     flex-direction: column;
     padding-top: 12vh;
+  }
+
+  .section.recent-work {
+    padding-top: 12vh;
+  }
+
+  .recent-work-item {
+    flex-direction: column;
   }
 
   .section.skils, .section.projects {
