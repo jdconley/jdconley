@@ -230,7 +230,7 @@ ${pageLinks}
 
 ## Key Information
 
-- Current Role: ${keyInfo.currentRole ?? "See homepage for details"}
+- Meanwhile: ${keyInfo.currentRole ?? "See homepage for details"}
 - Email: ${keyInfo.email ?? ""}
 - Twitter: ${keyInfo.twitter ?? ""}
 - Phone: ${keyInfo.phone ?? ""}
