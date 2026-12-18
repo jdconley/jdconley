@@ -39,7 +39,7 @@ I started **[Meanwhile](https://meanwhile.so)** in 2026. We build websites, apps
 
 We're making custom software affordable for owner-operators today. The bigger bet is that everyone in every business gets software built for how they actually work.
 
-I also make my own apps through my company, [Conley Chaos](https://conleychaos.com/apps). There are three of them right now, and the code for all three is on GitHub.
+I also make my own apps through my company, [Conley Chaos](https://conleychaos.com/apps). There are three of them right now, and the code for all three is on GitHub. The App Store listings are in the US store.
 
 - **[Scorebug Live](https://scorebug.live)** streams volleyball with the score on screen. Each team gets one link for its schedule, scores and live video, so the grandparents can watch in a browser. Film from an iPhone or iPad, and keep score on the camera, an Apple Watch or a second phone. It's [on the App Store](https://apps.apple.com/app/id6835267544). Scoring, recording and watching are free, every team gets a free trial stream, and after that streaming needs a plan. [Code](https://github.com/jdconley/scorebug).
 - **[Spike Jam](https://spikejam.com)** is arcade volleyball where you hit the ball so hard the floor breaks. One tap to play, an eight-chapter story, and you can yell at the ref. It's [in beta now](https://spikejam.com/#join) for iPhone and iPad, and coming soon to the App Store. [Code](https://github.com/jdconley/spike-jam).
