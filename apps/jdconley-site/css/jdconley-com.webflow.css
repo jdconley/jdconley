@@ -678,9 +678,9 @@ figcaption {
   inset: -4em 0% auto;
 }
 
-/* At least 3:1 on the page background, with the current slide darker. */
+/* At least 3:1 on the page background, dimmed or not, with the current slide darker. */
 .slide-nav .w-slider-dot {
-  background-color: #868686;
+  background-color: #7d7d7d;
 }
 
 .slide-nav .w-slider-dot.w-active {
