@@ -41,7 +41,19 @@ test("links to A Better Time from Little projects", async ({ page }) => {
   );
 });
 
-test("Pounce leads Little projects and links to its site", async ({ page }) => {
+test("Little projects opens with the Conley Chaos apps, newest first", async ({ page }) => {
+  await page.goto("/");
+  // The same three apps, in the same order, as conleychaos.com/apps.
+  const cards = page.locator("#vibe-projects .projects-link");
+  const hrefs = await cards.evaluateAll((links) => links.slice(0, 3).map((link) => link.getAttribute("href")));
+  expect(hrefs).toEqual(["https://scorebug.live", "https://spikejam.com", "https://play.conleychaos.com"]);
+
+  // Spike Jam has no App Store listing yet, so its card must not claim one.
+  await expect(cards.nth(1)).toContainText("in beta now for iPhone and iPad, coming soon to the App Store");
+  await expect(cards.nth(1)).not.toContainText("on the App Store");
+});
+
+test("Pounce links to its site from Little projects", async ({ page }) => {
   await page.goto("/");
   await expect(page.locator("#pounce")).toHaveCount(0);
   await expect(page.getByRole("link", { name: "Also Building" })).toHaveCount(0);
@@ -50,8 +62,7 @@ test("Pounce leads Little projects and links to its site", async ({ page }) => {
   await expect(project).toHaveCount(1);
   await expect(project).toHaveAttribute("href", "https://play.conleychaos.com");
   await expect(project).toContainText("Family game night, every night");
-  await expect(project).toContainText("on the App Store for iPhone and iPad");
-  await expect(page.locator("#vibe-projects .projects-link").first()).toHaveAttribute("href", "https://play.conleychaos.com");
+  await expect(project).toContainText("on the App Store for iPhone, iPad and Apple TV");
 
   const img = project.getByRole("img", { name: /cats cheering on a cat tower/ });
   await img.scrollIntoViewIfNeeded();
@@ -62,6 +73,18 @@ test("Pounce leads Little projects and links to its site", async ({ page }) => {
 
 
 for (const card of [
+  {
+    name: /Scorebug Live/,
+    href: "https://scorebug.live",
+    text: "Stream volleyball with the score on screen",
+    img: /Scorebug Live scoreboard/,
+  },
+  {
+    name: /Spike Jam/,
+    href: "https://spikejam.com",
+    text: "Hit the ball so hard the floor breaks",
+    img: /Spike Jam art/,
+  },
   {
     name: /Good First Token/,
     href: "https://goodfirsttoken.org",
