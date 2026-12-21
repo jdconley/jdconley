@@ -1,3 +1,4 @@
+import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 
 test("homepage renders core content and metadata", async ({ page }) => {
@@ -128,3 +129,38 @@ test("404 page renders expected message", async ({ page }) => {
   await expect(page.getByRole("heading", { name: "Page Not Found" })).toBeVisible();
   await expect(page.getByText("doesn't exist or has been moved")).toBeVisible();
 });
+
+for (const width of [390, 1440]) {
+  test(`home page passes WCAG AA and keeps its heading order at ${width} wide`, async ({ page }) => {
+    // Hold the carousel still, so a slide can't be scanned halfway through a fade.
+    await page.route("/", async (route) => {
+      const response = await route.fetch();
+      const html = await response.text();
+      await route.fulfill({ response, body: html.replace('data-autoplay="true"', 'data-autoplay="false"') });
+    });
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto("/");
+    // The section in view is at full strength and its neighbors are dimmed. Let that settle.
+    const dimmed = () => page.locator("#follow").evaluate((el) => Number(getComputedStyle(el).opacity));
+    await expect.poll(dimmed).toBeCloseTo(0.85, 2);
+    await expect.poll(() => page.locator(".based-in").evaluate((el) => Number(getComputedStyle(el).opacity))).toBe(1);
+
+    const violations = async () => {
+      const options = {
+        runOnly: { type: "tag" as const, values: ["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"] },
+        rules: { "heading-order": { enabled: true }, region: { enabled: true } },
+      };
+      const results = await new AxeBuilder({ page }).options(options).analyze();
+      return results.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(", ")}`);
+    };
+    expect(await violations()).toEqual([]);
+
+    if (width < 992) {
+      await page.locator(".navbar-button").click();
+      const close = page.locator(".menu.close");
+      await expect(close).toBeVisible();
+      await page.waitForTimeout(600); // the menu slides in
+      expect(await violations()).toEqual([]);
+    }
+  });
+}
