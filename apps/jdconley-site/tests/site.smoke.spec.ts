@@ -49,9 +49,11 @@ test("Little projects opens with the Conley Chaos apps, newest first", async ({ 
   const hrefs = await cards.evaluateAll((links) => links.slice(0, 3).map((link) => link.getAttribute("href")));
   expect(hrefs).toEqual(["https://scorebug.live", "https://spikejam.com", "https://play.conleychaos.com"]);
 
-  // Spike Jam has no App Store listing yet, so its card must not claim one.
-  await expect(cards.nth(1)).toContainText("in beta now for iPhone and iPad, coming soon to the App Store");
-  await expect(cards.nth(1)).not.toContainText("on the App Store");
+  // All three are released, so each card says so and none still calls itself a beta.
+  for (const index of [0, 1, 2]) {
+    await expect(cards.nth(index)).toContainText("on the App Store for iPhone");
+    await expect(cards.nth(index)).not.toContainText(/beta|coming soon/i);
+  }
 });
 
 test("Pounce links to its site from Little projects", async ({ page }) => {
