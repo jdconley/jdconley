@@ -53,14 +53,11 @@ test("Little projects opens with the Conley Chaos apps, newest first", async ({ 
     "https://play.conleychaos.com",
   ]);
 
-  // Plowdown has no App Store listing yet, so its card must not claim one.
-  await expect(cards.nth(0)).toContainText("play now in any browser, coming soon to the App Store for iPhone and iPad");
-  await expect(cards.nth(0)).not.toContainText("on the App Store");
-  // Its code is private, so the site is the only chip.
+  // Plowdown's code is private, so the site is the only chip.
   await expect(cards.nth(0).locator(".vibe-link")).toHaveText(["Site"]);
 
-  // The other three are released, so each card says so and none still calls itself a beta.
-  for (const index of [1, 2, 3]) {
+  // All four are released, so each card says so and none still calls itself a beta.
+  for (const index of [0, 1, 2, 3]) {
     await expect(cards.nth(index)).toContainText("on the App Store for iPhone");
     await expect(cards.nth(index)).not.toContainText(/beta|coming soon/i);
   }

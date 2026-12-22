@@ -50,6 +50,6 @@ The drawing is WebGL on the web and Metal on iOS. The sounds are all synthesized
 
 Plowdown runs in any browser right now. Play online and bots fill the empty machines, or play offline. Send a friend the link and they join from their browser.
 
-It's free. No ads, nothing to buy, no account, and it doesn't collect any data. The iPhone and iPad app is coming soon to the App Store.
+It's free. No ads, nothing to buy, no account, and it doesn't collect any data. The iPhone and iPad app is [on the App Store](https://apps.apple.com/app/id6849408307).
 
 [Go clear some snow →](https://plowdown.conleychaos.com)
