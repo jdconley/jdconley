@@ -17,6 +17,7 @@ export const authorPortrait = {
     "cross-platform-deployment-project": "top-right",
     "using-mysql-command-line-from-cnet": "top-right",
     "xmpp-presence-priority": "top-right",
+    "snowblower-game-that-never-worked": "bottom-left",
   },
 };
 
