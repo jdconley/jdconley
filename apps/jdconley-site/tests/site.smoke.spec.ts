@@ -44,13 +44,23 @@ test("links to A Better Time from Little projects", async ({ page }) => {
 
 test("Little projects opens with the Conley Chaos apps, newest first", async ({ page }) => {
   await page.goto("/");
-  // The same three apps, in the same order, as conleychaos.com/apps.
   const cards = page.locator("#vibe-projects .projects-link");
-  const hrefs = await cards.evaluateAll((links) => links.slice(0, 3).map((link) => link.getAttribute("href")));
-  expect(hrefs).toEqual(["https://scorebug.live", "https://spikejam.com", "https://play.conleychaos.com"]);
+  const hrefs = await cards.evaluateAll((links) => links.slice(0, 4).map((link) => link.getAttribute("href")));
+  expect(hrefs).toEqual([
+    "https://plowdown.conleychaos.com",
+    "https://scorebug.live",
+    "https://spikejam.com",
+    "https://play.conleychaos.com",
+  ]);
 
-  // All three are released, so each card says so and none still calls itself a beta.
-  for (const index of [0, 1, 2]) {
+  // Plowdown has no App Store listing yet, so its card must not claim one.
+  await expect(cards.nth(0)).toContainText("play now in any browser, coming soon to the App Store for iPhone and iPad");
+  await expect(cards.nth(0)).not.toContainText("on the App Store");
+  // Its code is private, so the site is the only chip.
+  await expect(cards.nth(0).locator(".vibe-link")).toHaveText(["Site"]);
+
+  // The other three are released, so each card says so and none still calls itself a beta.
+  for (const index of [1, 2, 3]) {
     await expect(cards.nth(index)).toContainText("on the App Store for iPhone");
     await expect(cards.nth(index)).not.toContainText(/beta|coming soon/i);
   }
@@ -76,6 +86,12 @@ test("Pounce links to its site from Little projects", async ({ page }) => {
 
 
 for (const card of [
+  {
+    name: /Plowdown/,
+    href: "https://plowdown.conleychaos.com",
+    text: "Clear the snow, bury your rivals",
+    img: /Plowdown art/,
+  },
   {
     name: /Scorebug Live/,
     href: "https://scorebug.live",
