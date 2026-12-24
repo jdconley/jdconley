@@ -53,13 +53,11 @@ test("Little projects opens with the Conley Chaos apps, newest first", async ({ 
     "https://play.conleychaos.com",
   ]);
 
-  // Plowdown's code is private, so the site is the only chip.
-  await expect(cards.nth(0).locator(".vibe-link")).toHaveText(["Site"]);
-
-  // All four are released, so each card says so and none still calls itself a beta.
+  // All four are released and open source, so each card says so and none still calls itself a beta.
   for (const index of [0, 1, 2, 3]) {
     await expect(cards.nth(index)).toContainText("on the App Store for iPhone");
     await expect(cards.nth(index)).not.toContainText(/beta|coming soon/i);
+    await expect(cards.nth(index).locator(".vibe-link")).toHaveText(["Site", "GitHub"]);
   }
 });
 

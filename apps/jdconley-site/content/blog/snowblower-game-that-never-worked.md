@@ -46,6 +46,8 @@ I also asked for Rust instead of TypeScript. There is one set of game rules, wri
 
 The drawing is WebGL on the web and Metal on iOS. The sounds are all synthesized in code. There are no audio files.
 
+The code is [on GitHub](https://github.com/jdconley/snowblowergame), under the MIT license.
+
 ## Go play it
 
 Plowdown runs in any browser right now. Play online and bots fill the empty machines, or play offline. Send a friend the link and they join from their browser.
