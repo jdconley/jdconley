@@ -162,6 +162,25 @@ figcaption {
   font-size: .7em;
 }
 
+.work-with-me-buttons {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1em 1.5em;
+  width: 100%;
+  margin-bottom: 1em;
+  display: flex;
+}
+
+.work-with-me-buttons .text-link {
+  font-size: max(.8em, 1rem);
+}
+
+@media screen and (min-width: 480px) {
+  .work-with-me-buttons .button {
+    font-size: max(.8em, 1rem);
+  }
+}
+
 .rich-text-block.in-homepage {
   width: 25em;
   font-size: 1em;
@@ -508,6 +527,10 @@ figcaption {
 
 .nav-text.buy {
   color: var(--medium-slate-blue);
+}
+
+.nav-link.w--current .nav-text.buy {
+  color: inherit;
 }
 
 .hello-title-wrap {

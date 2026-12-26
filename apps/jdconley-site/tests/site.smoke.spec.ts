@@ -28,6 +28,33 @@ test("critical contact and profile links are present", async ({ page }) => {
   await expect(page.locator('a[href="https://www.linkedin.com/in/jdconley"]')).toBeVisible();
 });
 
+test("work with me sends paid work to Meanwhile and sells no consulting of its own", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.locator('.nav-menu a[href="#work-with-me"]')).toContainText("Work With Me");
+
+  const section = page.locator("#work-with-me");
+  await expect(section.getByRole("link", { name: "Start a project" })).toHaveAttribute(
+    "href",
+    "https://meanwhile.so/contact"
+  );
+  await expect(section.getByRole("link", { name: "See what Meanwhile builds" })).toHaveAttribute(
+    "href",
+    "https://meanwhile.so/custom-software"
+  );
+  await expect(section.getByRole("listitem")).toHaveText([
+    "Advising",
+    "Board seats",
+    "Hanging out on boats",
+    "Chatting about interesting things",
+  ]);
+  await expect(section.getByRole("link", { name: "Contact me" })).toHaveAttribute("href", "#contact");
+
+  for (const path of ["/", "/how-this-is-built.html"]) {
+    await page.goto(path);
+    expect(await page.locator("body").textContent()).not.toMatch(/hire me|fractional|available to do/i);
+  }
+});
+
 test("links to A Better Time from Little projects", async ({ page }) => {
   await page.goto("/");
   const project = page.getByRole("link", { name: /A Better Time/ });
