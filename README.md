@@ -39,6 +39,8 @@ I started **[Meanwhile](https://meanwhile.so)** in 2026. We build websites, apps
 
 We're making custom software affordable for owner-operators today. The bigger bet is that everyone in every business gets software built for how they actually work.
 
+Need something built? [Start a project with Meanwhile](https://meanwhile.so/contact).
+
 I also make my own apps through my company, [Conley Chaos](https://conleychaos.com/apps). There are four of them right now, and the code for all of them is on GitHub. Plowdown and Spike Jam are on the App Store in the US and many other countries, and Scorebug Live and Pounce are in the US store.
 
 - **[Plowdown](https://plowdown.conleychaos.com)** is a snowblower game. Eight or more machines share one map, and everything you clear turns your color. Throw your snow at rivals to jam them, and keep going to bury them. It plays in any web browser, and it's free [on the App Store](https://apps.apple.com/app/id6849408307) for iPhone and iPad, with no ads, nothing to buy and no account. [Code](https://github.com/jdconley/snowblowergame).
