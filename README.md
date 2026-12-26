@@ -18,7 +18,7 @@ Based in **South Lake Tahoe, CA**. I’ve been shipping software for **25+ years
 
 ## Highlights
 
-- **Meanwhile**: I started it in 2026 and lead it. Websites, apps, and back office tools for small businesses, kept current.
+- **Meanwhile**: I started it in 2026 and lead it. Websites, apps, and back office tools for small businesses, nonprofits and local government, kept current.
 - **AfterHour** Head of Engineering, 2022 to 2026. Consumer finance social, AI trading, AI product development workflows.
 - **Brava**: VP and Head of Software Engineering. Complex consumer IoT + custom Linux OS; acquired in 2019 by [Middleby](https://www.google.com/finance/quote/MIDD:NASDAQ) (`$MIDD`).
 - **RealCrowd**: Co-founder / CTO. Direct commercial real estate investing marketplace (YC Summer 2013).
@@ -35,7 +35,7 @@ Based in **South Lake Tahoe, CA**. I’ve been shipping software for **25+ years
 
 ## What I’m up to now
 
-I started **[Meanwhile](https://meanwhile.so)** in 2026. We build websites, apps, and back office tools for the people SaaS forgot: small businesses run by their owners. Restaurants, charters, dog trainers, CRE syndicators. The folks who've been stuck with templates for thirty years because a real shop wanted a year of their revenue. With AI, a small team can ship a fully branded stack in days and keep it current month after month.
+I started **[Meanwhile](https://meanwhile.so)** in 2026. We build websites, apps, and back office tools for the people SaaS forgot: small businesses run by their owners. Restaurants, charters, dog trainers, CRE syndicators. The folks who've been stuck with templates for thirty years because a real shop wanted a year of their revenue. With AI, a small team can ship a fully branded stack in days and keep it current month after month. We build for nonprofits and local government too.
 
 We're making custom software affordable for owner-operators today. The bigger bet is that everyone in every business gets software built for how they actually work.
 

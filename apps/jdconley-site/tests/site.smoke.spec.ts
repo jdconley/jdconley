@@ -41,6 +41,12 @@ test("work with me sends paid work to Meanwhile and sells no consulting of its o
     "href",
     "https://meanwhile.so/custom-software"
   );
+  await expect(section.getByRole("listitem")).toHaveText([
+    "Advising",
+    "Board seats",
+    "Hanging out on boats",
+    "Chatting about interesting things",
+  ]);
   await expect(section.getByRole("link", { name: "Contact me" })).toHaveAttribute("href", "#contact");
 
   for (const path of ["/", "/how-this-is-built.html"]) {

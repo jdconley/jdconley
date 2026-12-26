@@ -175,6 +175,12 @@ figcaption {
   font-size: max(.8em, 1rem);
 }
 
+@media screen and (min-width: 480px) {
+  .work-with-me-buttons .button {
+    font-size: max(.8em, 1rem);
+  }
+}
+
 .rich-text-block.in-homepage {
   width: 25em;
   font-size: 1em;
